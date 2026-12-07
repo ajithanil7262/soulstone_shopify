@@ -1,0 +1,14 @@
+{
+  "sections": {
+    "collection": {
+      "type": "collection"
+    },
+    "faq": {
+      "type": "category-faq"
+    }
+  },
+  "order": [
+    "collection",
+    "faq"
+  ]
+}

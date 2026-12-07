@@ -1,0 +1,26 @@
+{
+  "sections": {
+    "hero": {
+      "type": "hero"
+    },
+    "featured": {
+      "type": "featured"
+    },
+    "story-intro": {
+      "type": "story-intro"
+    },
+    "voices": {
+      "type": "voices"
+    },
+    "faq": {
+      "type": "category-faq"
+    }
+  },
+  "order": [
+    "hero",
+    "featured",
+    "voices",
+    "story-intro",
+    "faq"
+  ]
+}

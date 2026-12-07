@@ -1,0 +1,1 @@
+{% if product.featured_image %}{{ product.featured_image | image_url: width: 1000 }}{% else %}{{ product.handle | append: '.webp' | asset_url }}{% endif %}

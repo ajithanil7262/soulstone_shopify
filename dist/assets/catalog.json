@@ -1,0 +1,211 @@
+[
+  {
+    "handle": "shea-butter-blush",
+    "name": "Shea Butter Blush",
+    "num": 8,
+    "price": 285,
+    "grams": 125,
+    "ingredients": "Olive, coconut and palm oils, shea butter, cocoa butter",
+    "category": "Butter & milk",
+    "department": "Soulstone Naturals"
+  },
+  {
+    "handle": "moroccan-clay",
+    "name": "Moroccan Clay",
+    "num": 7,
+    "price": 285,
+    "grams": 125,
+    "ingredients": "Moroccan clay, shea butter, cocoa butter, base oils",
+    "category": "Clay & charcoal",
+    "department": "Soulstone Naturals"
+  },
+  {
+    "handle": "sandal-charcoal",
+    "name": "Sandal Charcoal",
+    "num": 21,
+    "price": 300,
+    "grams": 125,
+    "ingredients": "Activated charcoal, sandalwood oil, lavender essential oil",
+    "category": "Clay & charcoal",
+    "department": "Soulstone Naturals"
+  },
+  {
+    "handle": "lavender-calendula",
+    "name": "Lavender Calendula",
+    "num": 19,
+    "price": 255,
+    "grams": 125,
+    "ingredients": "Calendula flowers, lavender essential oil, sandalwood oil, base oils",
+    "category": "Botanical",
+    "department": "Soulstone Naturals"
+  },
+  {
+    "handle": "vanilla-charcoal",
+    "name": "Vanilla Charcoal",
+    "num": 14,
+    "price": 300,
+    "grams": 125,
+    "ingredients": "Charcoal, beeswax, rosemary essential oil, tea tree essential oil, base oils",
+    "category": "Clay & charcoal",
+    "department": "Soulstone Naturals"
+  },
+  {
+    "handle": "orange-charcoal",
+    "name": "Orange Charcoal",
+    "num": 5,
+    "price": 320,
+    "grams": 125,
+    "ingredients": "Orange powder, orange essential oil, charcoal, shea butter, cocoa butter, base oils",
+    "category": "Clay & charcoal",
+    "department": "Soulstone Naturals"
+  },
+  {
+    "handle": "milky-french-green-10",
+    "name": "Milky French Green",
+    "num": 10,
+    "price": 320,
+    "grams": 125,
+    "ingredients": "French green clay, Moroccan clay, chocolate clay, cocoa butter, essential oils",
+    "category": "Clay & charcoal",
+    "department": "Soulstone Naturals"
+  },
+  {
+    "handle": "peach",
+    "name": "Peach",
+    "num": 15,
+    "price": 285,
+    "grams": 125,
+    "ingredients": "Goat milk, shea butter, beeswax",
+    "category": "Butter & milk",
+    "department": "Soulstone Naturals"
+  },
+  {
+    "handle": "moroccan-clay-jasmine",
+    "name": "Moroccan Clay Jasmine",
+    "num": 9,
+    "price": 295,
+    "grams": 110,
+    "ingredients": "Moroccan clay, chocolate clay, cocoa butter, essential oils",
+    "category": "Clay & charcoal",
+    "department": "Soulstone Naturals"
+  },
+  {
+    "handle": "milky-french-green-11",
+    "name": "Milky French Green",
+    "num": 11,
+    "price": 255,
+    "grams": 125,
+    "ingredients": "Crushed coffee, coffee essential oil, chocolate clay, base oils",
+    "category": "Clay & charcoal",
+    "department": "Soulstone Naturals"
+  },
+  {
+    "handle": "french-moroccan-clay",
+    "name": "French & Moroccan Clay",
+    "num": 20,
+    "price": 255,
+    "grams": 125,
+    "ingredients": "French green clay, Moroccan green clay, Manjishta powder, base oils",
+    "category": "Clay & charcoal",
+    "department": "Soulstone Naturals"
+  },
+  {
+    "handle": "oat-milk",
+    "name": "Oat Milk",
+    "num": 24,
+    "price": 245,
+    "grams": 125,
+    "ingredients": "Oat milk, goat milk, beeswax, virgin coconut oil",
+    "category": "Butter & milk",
+    "department": "Soulstone Naturals"
+  },
+  {
+    "handle": "lavender-glow",
+    "name": "Lavender Glow",
+    "num": 13,
+    "price": 225,
+    "grams": 120,
+    "ingredients": "Goat milk, coconut milk, lavender",
+    "category": "Butter & milk",
+    "department": "Soulstone Naturals"
+  },
+  {
+    "handle": "pepper-lavender",
+    "name": "Pepper Lavender",
+    "num": 23,
+    "price": 225,
+    "grams": 110,
+    "ingredients": "Raw pepper, beeswax, peppermint essential oil, lavender essential oil, base oils",
+    "category": "Botanical",
+    "department": "Soulstone Naturals"
+  },
+  {
+    "handle": "lavender-conditioning",
+    "name": "Lavender Conditioning",
+    "num": 25,
+    "price": 325,
+    "grams": 125,
+    "ingredients": "Avocado oil, jojoba oil, shea butter, mango butter, cocoa butter, base oils",
+    "category": "Botanical",
+    "department": "Soulstone Naturals"
+  },
+  {
+    "handle": "fresh-lemon",
+    "name": "Fresh Lemon",
+    "num": 6,
+    "price": 285,
+    "grams": 125,
+    "ingredients": "Shea butter, cocoa butter, lemon essential oil, lemongrass essential oil, base oils",
+    "category": "Botanical",
+    "department": "Soulstone Naturals"
+  },
+  {
+    "handle": "green-sandal",
+    "name": "Green Sandal",
+    "num": 16,
+    "price": 315,
+    "grams": 125,
+    "ingredients": "Green clay, avocado oil, sandal essential oil, sandal oil, base oils",
+    "category": "Botanical",
+    "department": "Soulstone Naturals"
+  },
+  {
+    "handle": "shea-butter-conditioning-bar",
+    "name": "Shea Butter Conditioning Bar",
+    "num": 1,
+    "price": 225,
+    "grams": 130,
+    "ingredients": "Shea butter, base oils",
+    "category": "Butter & milk",
+    "department": "Soulstone Naturals"
+  },
+  {
+    "handle": "rose-charcoal",
+    "name": "Rose Charcoal",
+    "num": 4,
+    "price": 320,
+    "grams": 125,
+    "ingredients": "Activated charcoal, rose essential oil, shea butter, cocoa butter, base oils",
+    "category": "Clay & charcoal",
+    "department": "Soulstone Naturals"
+  },
+  {
+    "handle": "pink-lily",
+    "name": "Pink Lily",
+    "num": 12,
+    "price": 355,
+    "grams": 125,
+    "ingredients": "Avocado butter, chamomile essential oil, lily aromatic oil, base oils",
+    "category": "Botanical",
+    "department": "Soulstone Naturals"
+  },
+  {
+    "handle": "thene-varam",
+    "name": "Thene Varam",
+    "grams": 400,
+    "ingredients": "Raw forest honey, nuts, dried fruits and seeds",
+    "category": "Thene Varam",
+    "department": "Thene Varam",
+    "price": null
+  }
+]

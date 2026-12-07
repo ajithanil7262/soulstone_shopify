@@ -1,0 +1,4 @@
+<section class="wrap collection"><div class="heading"><h2>The product collection</h2><a class="under" href="{{ routes.all_products_collection_url }}">View all products</a></div>{% render 'departments', featured: true %}<div class="grid">{% assign handles = 'shea-butter-blush,moroccan-clay,sandal-charcoal,lavender-calendula' | split: ',' %}{% for handle in handles %}{% assign bar = all_products[handle] %}{% if bar != blank %}{% render 'card', product: bar %}{% endif %}{% endfor %}</div></section>
+{% schema %}
+{"name": "Featured products", "settings": []}
+{% endschema %}

@@ -1,0 +1,63 @@
+[
+  {
+    "name": "theme_info",
+    "theme_name": "Soulstone Naturals",
+    "theme_author": "Soulstone Naturals",
+    "theme_version": "1.0.0",
+    "theme_documentation_url": "https://help.shopify.com/en/manual/online-store/themes",
+    "theme_support_url": "https://help.shopify.com/"
+  },
+  {
+    "name": "Storefront design",
+    "settings": [
+      {
+        "type": "select",
+        "id": "edition",
+        "label": "Design",
+        "default": "atelier",
+        "options": [
+          {
+            "value": "atelier",
+            "label": "Travertine Atelier"
+          },
+          {
+            "value": "portico",
+            "label": "Portico"
+          },
+          {
+            "value": "journal",
+            "label": "Botanical Journal"
+          },
+          {
+            "value": "cinema",
+            "label": "Cinema"
+          },
+          {
+            "value": "index",
+            "label": "The Soap Index"
+          },
+          {
+            "value": "triptych",
+            "label": "Triptych"
+          },
+          {
+            "value": "orbit",
+            "label": "Orbit"
+          },
+          {
+            "value": "contact-sheet",
+            "label": "The Contact Sheet"
+          },
+          {
+            "value": "gallery-plate",
+            "label": "Gallery Plate"
+          },
+          {
+            "value": "maison-label",
+            "label": "Maison Label"
+          }
+        ]
+      }
+    ]
+  }
+]

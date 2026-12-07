@@ -1,0 +1,4 @@
+<section class="wrap page"><h1>{% if collection.current_type == 'Handcrafted soap' or collection.current_type == 'Soulstone Soaps' %}Soulstone Naturals{% elsif collection.current_type == 'Soul Stone Naturals' %}Thene Varam{% elsif collection.current_type %}{{ collection.current_type | escape }}{% elsif collection.handle == 'all' %}All products{% else %}{{ collection.title | escape }}{% endif %}</h1>{% render 'departments', show_all: true %}{% paginate collection.products by 8 %}<div class="grid">{% for product in collection.products %}{% render 'card', product: product %}{% else %}<p>No products in this collection yet.</p>{% endfor %}</div>{% render 'product-pages', paginate: paginate %}{% endpaginate %}</section>
+{% schema %}
+{"name": "Collection", "settings": []}
+{% endschema %}
