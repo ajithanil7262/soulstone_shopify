@@ -38,3 +38,42 @@ footer {
     min-height: 44px;
   }
 }
+
+@media (max-width: 850px) {
+  .grid .card {
+    display: flex;
+    flex-direction: column;
+    align-self: stretch;
+    min-width: 0;
+  }
+
+  .card > a:first-child {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+  }
+
+  .card .cardline {
+    flex: 1;
+    display: flex;
+    flex-flow: column nowrap;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 4px;
+  }
+
+  .card h3,
+  .card .meta {
+    white-space: normal;
+    overflow-wrap: break-word;
+    line-height: 1.25;
+  }
+
+  .card .quickbag {
+    width: 100%;
+    min-height: 44px;
+    padding-inline: 8px;
+    text-align: center;
+  }
+}
