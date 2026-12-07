@@ -4,3 +4,37 @@
 @media(max-width:760px){body:not(.compare) .stage h1{font-size:clamp(38px,8vw,59px)}body:not(.compare) .stage p{font-size:15px}body:not(.compare) .at,body:not(.compare) .port,body:not(.compare) .indexhero,body:not(.compare) .orbit{grid-template-columns:1fr}body:not(.compare) .at .intro,body:not(.compare) .port .intro,body:not(.compare) .indexhero .intro,body:not(.compare) .orbit .intro{padding:26px 6%}body:not(.compare) .at figure,body:not(.compare) .port figure,body:not(.compare) .indexhero figure,body:not(.compare) .plate figure{height:260px}body:not(.compare) .port{padding:20px 6%;gap:0}body:not(.compare) .port figure{width:68%;justify-self:center;order:2}body:not(.compare) .port .intro,body:not(.compare) .orbit .intro{text-align:center}body:not(.compare) .port p,body:not(.compare) .orbit p{margin-inline:auto}body:not(.compare) .journal .spread{grid-template-columns:1fr .7fr;gap:12px}body:not(.compare) .journal .intro{grid-column:1/-1;border:0;padding:0}body:not(.compare) .journal figure{height:170px}body:not(.compare) .cine{min-height:435px}body:not(.compare) .cine .intro{padding:40px 6%}body:not(.compare) .indexhero{gap:12px;padding:18px 5%}body:not(.compare) .indexhero .intro{padding:12px 0}body:not(.compare) .trip{grid-template-columns:1fr 1fr;gap:12px;padding:24px 5%}body:not(.compare) .trip .intro{grid-row:1;grid-column:1/-1}body:not(.compare) .trip figure,body:not(.compare) .trip figure:last-child{height:180px;margin:0}body:not(.compare) .orbit{padding:18px 6%}body:not(.compare) .orbit figure{width:210px}body:not(.compare) .mosaic{grid-template-columns:1fr 1fr;grid-template-rows:auto 170px 115px;gap:6px;padding:15px 4%}body:not(.compare) .mosaic .intro{grid-column:1/-1;grid-row:auto;padding:25px}body:not(.compare) .mosaic figure:first-of-type{grid-row:span 2}body:not(.compare) .plate{grid-template-columns:22px 1fr;padding:20px 5%;gap:15px}body:not(.compare) .plate .intro{grid-column:1/-1}body:not(.compare) .labelhero{min-height:440px}body:not(.compare) .labelhero .intro{padding:30px 25px}body:not(.compare) .voice-head{display:block}body:not(.compare) .voice-head h2{margin-top:10px}body:not(.compare) .voices{padding-block:32px}body:not(.compare) .voices soulstone-voices{grid-template-columns:1fr}body:not(.compare) .vtext blockquote{min-height:3em}body:not(.compare) .vfilm video{max-height:320px}body:not(.compare) .d2 .vfilm,body:not(.compare) .d7 .vfilm{border-radius:70px 70px 0 0}}
 
 .product-pages{display:flex;gap:16px;align-items:center;justify-content:center;flex-wrap:wrap;margin:32px auto 0;font-size:14px}.product-pages[hidden]{display:none}.product-pages button,.product-pages a,.product-pages .disabled{border:1px solid var(--rule);padding:10px 16px;min-height:44px;display:inline-flex;align-items:center}.product-pages :disabled,.product-pages .disabled{opacity:.45}
+
+footer {
+  background-color: #eee8df;
+}
+
+@media (max-width: 680px) {
+  footer .foot {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    column-gap: 24px;
+    row-gap: 0;
+    padding-block: 22px;
+  }
+
+  footer .foot > a:first-child {
+    grid-column: 1;
+    grid-row: 1 / span 3;
+    justify-self: start;
+  }
+
+  footer .foot > a:first-child img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+  }
+
+  footer .foot > a:not(:first-child) {
+    grid-column: 2;
+    display: flex;
+    align-items: center;
+    min-height: 44px;
+  }
+}
